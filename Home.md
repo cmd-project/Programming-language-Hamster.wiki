@@ -11,11 +11,12 @@ Hamster
 `print_text["hello world"]`
 
 جهت یادگیری بیشتر باید به این کانال تلگرامی مراجعه کنید:
+
 https://t.me/+s5V547d3LtJlM2M0
 یاحق زبان همستر 
 برای اجرا فایل خود ابتدا در ترموکس یا ترمینال لینوکس:
-pip install python
-pip install git
+pip install python ---
+pip install git ---
 git clone https://github.com/cmd-project/Programming-language-Hamster/
 
 python hamster.py <ادرس فایل همستر>
